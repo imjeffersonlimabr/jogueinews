@@ -88,14 +88,13 @@
   },
   {
     "saida": "posts/2026-11-30/08.png",
-    "modelo": "duplo",
+    "modelo": "foto",
     "titulo": "Emissário Submarino de Ipanema passa por revitalização inédita; mergulhadores trocam 720 peças",
     "fotos": [
-      "posts/2026-11-30/fotos/ipanema.jpg",
       "posts/2026-11-30/fotos/mergulhador.jpg"
     ],
-    "legenda": "O Emissário Submarino de Ipanema, no Rio, inaugurado há 51 anos, passa por obras para a troca de 720 peças que o protegem contra corrosão, os chamados anodos de sacrifício. É a primeira vez que a substituição é feita.\n\n🔹 O trabalho é feito por mergulhadores, a até 30 metros de profundidade. Cada peça tem 1,8 m e pesa 140 kg.\n📊 O investimento é de R$ 19,9 milhões, e as obras vão até o segundo semestre de 2027.\n📍 A estrutura tem 4,3 km de extensão e atende cerca de 700 mil cariocas.\n\nFonte: Agência Brasil\n📷 Foto: Julia Sumangil/CC BY-SA 4.0 e Ahmad Faiz Mustafa/CC BY-SA 3.0 (Wikimedia Commons)\n\n#JogueiNews #Rio #Ipanema #Saneamento",
-    "alt": "Montagem com a praia de Ipanema e um mergulhador, em fotos ilustrativas",
+    "legenda": "O Emissário Submarino de Ipanema, no Rio, inaugurado há 51 anos, passa por obras para a troca de 720 peças que o protegem contra corrosão, os chamados anodos de sacrifício. É a primeira vez que a substituição é feita.\n\n🔹 O trabalho é feito por mergulhadores, a até 30 metros de profundidade. Cada peça tem 1,8 m e pesa 140 kg.\n📊 O investimento é de R$ 19,9 milhões, e as obras vão até o segundo semestre de 2027.\n📍 A estrutura tem 4,3 km de extensão e atende cerca de 700 mil cariocas.\n\nFonte: Agência Brasil\n📷 Foto ilustrativa: Ahmad Faiz Mustafa/CC BY-SA 3.0 (Wikimedia Commons)\n\n#JogueiNews #Rio #Ipanema #Saneamento",
+    "alt": "Mergulhador sob a água, em foto ilustrativa",
     "horario": "15:00",
     "fonte": "Agência Brasil"
   },
@@ -113,14 +112,13 @@
   },
   {
     "saida": "posts/2026-11-30/10.png",
-    "modelo": "duplo",
+    "modelo": "foto",
     "titulo": "Roraima é o estado onde a moradia mais pesa no orçamento: 39,28% dos gastos das famílias, aponta IBGE",
     "fotos": [
-      "posts/2026-11-30/fotos/boavista.jpg",
       "posts/2026-11-30/fotos/predios.jpg"
     ],
-    "legenda": "Roraima lidera o ranking nacional de gastos proporcionais com moradia, segundo a Pesquisa de Orçamentos Familiares (POF) 2024-2025, do IBGE, divulgada na sexta (27).\n\n📊 A habitação responde por 39,28% das despesas de consumo das famílias do estado, ou R$ 1.895,24 por mês, incluindo aluguel, energia, água, esgoto e gás.\n🔹 A alimentação é a segunda maior despesa, com R$ 889,15 por mês, e o transporte vem em seguida, com R$ 736,58.\n📍 As famílias de Roraima gastam em média R$ 4.824,44 por mês com consumo.\n\nFonte: g1\n📷 Foto: Domínio público (SallesNeto_BR) e Mateusmatsuda/CC BY-SA 4.0 (Wikimedia Commons)\n\n#JogueiNews #IBGE #Moradia #Roraima",
-    "alt": "Montagem com vista de Boa Vista, em Roraima, e prédios residenciais, em fotos ilustrativas",
+    "legenda": "Roraima lidera o ranking nacional de gastos proporcionais com moradia, segundo a Pesquisa de Orçamentos Familiares (POF) 2024-2025, do IBGE, divulgada na sexta (27).\n\n📊 A habitação responde por 39,28% das despesas de consumo das famílias do estado, ou R$ 1.895,24 por mês, incluindo aluguel, energia, água, esgoto e gás.\n🔹 A alimentação é a segunda maior despesa, com R$ 889,15 por mês, e o transporte vem em seguida, com R$ 736,58.\n📍 As famílias de Roraima gastam em média R$ 4.824,44 por mês com consumo.\n\nFonte: g1\n📷 Foto ilustrativa: Mateusmatsuda/CC BY-SA 4.0 (Wikimedia Commons)\n\n#JogueiNews #IBGE #Moradia #Roraima",
+    "alt": "Prédios residenciais, em foto ilustrativa",
     "horario": "17:00",
     "fonte": "g1"
   }
