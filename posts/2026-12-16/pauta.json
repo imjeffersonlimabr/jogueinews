@@ -1,0 +1,159 @@
+[
+ {
+  "saida": "posts/2026-12-16/01.png",
+  "modelo": "foto",
+  "titulo": "Escala 5x2 começa a valer hoje: jornada semanal cai de 44 para 42 horas, sem redução de salário",
+  "fotos": [
+   "posts/2026-12-16/fotos/ebc.jpg"
+  ],
+  "legenda": "A escala 5x2 passa a valer nesta quarta-feira (16), depois que o STF rejeitou os pedidos para adiar a mudança.\n\n🔹 O trabalhador passa a ter dois dias de descanso remunerado por semana.\n⏰ O limite da jornada cai de 44 para 42 horas semanais, sem corte de salário. Em 16/12/2027, o limite será de 40 horas.\n📊 O divisor do salário-hora passa de 220 para 210 e, depois, para 200.\n\nPontos como a jornada diária de 8h24 sem adicional ainda estão em discussão no STF. A fiscalização terá um período inicial de 90 dias com foco em orientação.\n\nFonte: Agência Brasil\n📷 Foto: Joédson Alves/Agência Brasil\n\n#JogueiNews #Escala5x2 #Trabalho #Economia",
+  "alt": "Entrada da sede da EBC, com painel azul da empresa de comunicação pública, uma das que adotam a escala 5x2.",
+  "horario": "09:00",
+  "fonte": "Agência Brasil"
+ },
+ {
+  "saida": "posts/2026-12-16/02.png",
+  "modelo": "duplo",
+  "titulo": "Rio segue em calor nível 3: termômetros chegam a 39°C e prefeitura reforça alerta",
+  "fotos": [
+   "posts/2026-12-16/fotos/calor.jpg",
+   "posts/2026-12-16/fotos/copa.jpg"
+  ],
+  "legenda": "O Rio de Janeiro permanece no nível 3 (Calor 3) do protocolo de calor da prefeitura. Na terça-feira (15), a máxima chegou a 39°C, no Aeroporto de Jacarepaguá, segundo a Redemet.\n\n📍 O nível 3 vale quando a sensação térmica fica entre 36°C e 40°C e há previsão de persistência por ao menos três dias seguidos.\n🔹 Há previsão de pancadas isoladas de chuva, com raios e rajadas de vento.\n\nDicas: beber bastante água, evitar o sol entre 10h e 16h, usar protetor solar e roupas leves.\n\nFonte: Agência Brasil\n📷 Fotos: Fernando Frazão/Agência Brasil; Wilfredo Rodríguez/Wikimedia Commons (CC0)\n\n#JogueiNews #Calor #RioDeJaneiro #Clima",
+  "alt": "Pessoa de bermuda segura uma garrafa de água em dia quente no Rio, ao lado de vista da praia de Copacabana.",
+  "horario": "10:00",
+  "fonte": "Agência Brasil",
+  "foco": [
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ {
+  "saida": "posts/2026-12-16/03.png",
+  "modelo": "foto",
+  "titulo": "Cármen Lúcia vota a favor e STF chega a 7 a 0 pela constitucionalidade da Lei da Dosimetria",
+  "fotos": [
+   "posts/2026-12-16/fotos/stf.jpg"
+  ],
+  "legenda": "A ministra Cármen Lúcia votou nesta terça-feira (15) e o placar do julgamento da Lei da Dosimetria no STF chegou a 7 a 0 pela constitucionalidade da norma.\n\n🔹 A lei proíbe somar penas de golpe de Estado e de abolição violenta do Estado Democrático de Direito quando os crimes ocorrem no mesmo contexto, e muda regras de progressão de regime.\n📊 Votaram a favor: Alexandre de Moraes (relator), Flávio Dino (com ressalvas), Dias Toffoli, Gilmar Mendes, Cristiano Zanin, Nunes Marques e Cármen Lúcia.\n⏰ A norma foi questionada por partidos e pela ABI, que alegam falhas no processo legislativo e inconstitucionalidade.\n\nSegundo a ministra, a lei não trata de anistia.\n\nFonte: Agência Brasil\n📷 Foto: Tânia Rêgo/Agência Brasil\n\n#JogueiNews #STF #Dosimetria #Política",
+  "alt": "A ministra Cármen Lúcia fala sentada, diante de um microfone, durante sessão.",
+  "horario": "11:00",
+  "fonte": "Agência Brasil",
+  "foco": [
+   [
+    0.55,
+    0.35
+   ]
+  ]
+ },
+ {
+  "saida": "posts/2026-12-16/04.png",
+  "modelo": "duplo",
+  "titulo": "INSS: tempo médio de espera cai para 21 dias em dezembro, mas fila de pedidos volta a crescer",
+  "fotos": [
+   "posts/2026-12-16/fotos/inss.jpg",
+   "posts/2026-12-16/fotos/bolsa.jpg"
+  ],
+  "legenda": "O tempo médio de espera por decisão no INSS caiu para 21 dias em dezembro, segundo balanço do Conselho Nacional da Previdência Social. Em fevereiro, eram 59 dias.\n\n📊 Os pedidos pendentes subiram pelo segundo mês seguido: 1,231 milhão em novembro. Ainda assim, a fila está 60,7% menor que em fevereiro (3,128 milhões).\n🔹 Cerca de 5,15 milhões de aposentados e pensionistas receberam de volta R$ 3,65 bilhões em descontos associativos indevidos.\n\nEntre as medidas citadas estão a nomeação de cerca de 2,5 mil servidores, perícias por teleatendimento e mutirões.\n\nFonte: Agência Brasil\n📷 Fotos: Fabio Rodrigues-Pozzebom/Agência Brasil; Rafa Neddermeyer/Agência Brasil\n\n#JogueiNews #INSS #Previdência #Economia",
+  "alt": "Fachada do edifício do Ministério da Previdência Social, em Brasília, ao lado de uma calculadora sobre moedas e notas.",
+  "horario": "12:00",
+  "fonte": "Agência Brasil"
+ },
+ {
+  "saida": "posts/2026-12-16/05.png",
+  "modelo": "foto",
+  "titulo": "Brasil não assina declaração final do G20 divulgada pela Casa Branca; Itamaraty cita temas suprimidos",
+  "fotos": [
+   "posts/2026-12-16/fotos/miami.jpg"
+  ],
+  "legenda": "O Brasil não assinou a chamada \"Declaração de Doral\", documento do G20 divulgado pela Casa Branca na terça-feira (15), após a cúpula em Miami.\n\n🔹 O Itamaraty afirmou que não reconhece o texto como a Declaração de Líderes do G20.\n📍 Segundo a nota, a presidência americana retirou temas como mudança do clima, transição energética e desenvolvimento sustentável.\n📊 O governo também criticou o trecho que busca legitimar tarifas aplicadas pelos EUA e a exclusão da África do Sul dos trabalhos de 2026.\n\nOs demais participantes, a União Europeia e a União Africana assinaram.\n\nFonte: Agência Brasil\n📷 Foto: Wilfredo Rodríguez/Wikimedia Commons (CC0)\n\n#JogueiNews #G20 #Itamaraty #Mundo",
+  "alt": "Horizonte de prédios de Miami visto da baía de Biscayne, cidade-sede da cúpula do G20.",
+  "horario": "13:00",
+  "fonte": "Agência Brasil",
+  "foco": [
+   [
+    0.5,
+    0.45
+   ]
+  ]
+ },
+ {
+  "saida": "posts/2026-12-16/06.png",
+  "modelo": "duplo",
+  "titulo": "BBB27: Maria Melilo, campeã do BBB11, assina com a Globo e está confirmada na Casa de Vidro, diz portal",
+  "fotos": [
+   "posts/2026-12-16/fotos/tv.jpg",
+   "posts/2026-12-16/fotos/globo.jpg"
+  ],
+  "legenda": "Segundo o Portal Leo Dias, Maria Melilo, campeã do BBB11, assinou contrato com a Globo e está confirmada na Casa de Vidro do BBB27.\n\n🔹 Ela venceu o BBB11 com 43% dos votos e levou R$ 1,5 milhão.\n⏰ De acordo com a matéria, o contrato foi assinado poucos dias antes da publicação, nesta terça-feira (15).\n\nA informação foi apurada pelo portal com pessoas próximas à ex-sister. Não há comunicado oficial da Globo.\n\nFonte: Portal Leo Dias\n📷 Fotos: Solomon203/Wikimedia Commons (CC BY-SA 4.0); Doll91939/Wikimedia Commons (CC BY-SA 4.0)\n\n#JogueiNews #BBB27 #Entretenimento",
+  "alt": "Câmera de televisão em estúdio, ao lado da sede da TV Globo.",
+  "horario": "14:00",
+  "fonte": "Portal Leo Dias"
+ },
+ {
+  "saida": "posts/2026-12-16/07.png",
+  "modelo": "foto",
+  "titulo": "Mega-Sena: aposta de Campo Grande leva R$ 15,3 milhões; Mega da Virada deve passar de R$ 1 bilhão",
+  "fotos": [
+   "posts/2026-12-16/fotos/mega.jpg"
+  ],
+  "legenda": "Uma aposta simples de Campo Grande (MS) acertou as seis dezenas do concurso 3.099 da Mega-Sena e leva R$ 15.317.036,35.\n\n📊 Dezenas sorteadas: 28, 30, 33, 43, 51 e 57.\n🔹 18 apostas acertaram cinco números e recebem R$ 58.231,21 cada; 1.883 acertaram a quadra e levam R$ 795,20.\n⏰ A Mega da Virada será em 1º de janeiro de 2027, com prêmio estimado acima de R$ 1 bilhão. Apostas até as 22h de 31 de dezembro.\n\nFonte: Agência Brasil\n📷 Foto: Rafa Neddermeyer/Agência Brasil\n\n#JogueiNews #MegaSena #MegaDaVirada #Loteria",
+  "alt": "Volantes da Mega-Sena espalhados sobre uma mesa, com uma caneta.",
+  "horario": "15:00",
+  "fonte": "Agência Brasil"
+ },
+ {
+  "saida": "posts/2026-12-16/08.png",
+  "modelo": "foto",
+  "titulo": "PF desarticula grupo suspeito de fraudes contra correntistas da Caixa; 3.168 tokens foram gerados sem autorização",
+  "fotos": [
+   "posts/2026-12-16/fotos/pf.jpg"
+  ],
+  "legenda": "A Polícia Federal deflagrou na terça-feira (15) a Operação Serviço Especializado contra um grupo suspeito de invadir sistemas e aplicar fraudes eletrônicas contra correntistas da Caixa.\n\n📍 Foram cumpridos 1 mandado de prisão preventiva, 3 de busca e apreensão e 3 medidas cautelares, em São Paulo, Rio de Janeiro e Armação dos Búzios (RJ).\n🔹 Segundo a PF, o grupo aliciava empregados e terceirizados para instalar programas maliciosos. Ao menos 3.168 tokens foram gerados em menos de um mês.\n\nDica da PF: não aceite ajuda de desconhecidos em caixas eletrônicos e proteja a senha.\n\nFonte: Agência Brasil\n📷 Foto: Marcelo Camargo/Agência Brasil\n\n#JogueiNews #PF #Segurança #Fraude",
+  "alt": "Viatura da Polícia Federal e agente em frente a prédio, em Brasília.",
+  "horario": "16:00",
+  "fonte": "Agência Brasil",
+  "foco": [
+   [
+    0.55,
+    0.5
+   ]
+  ]
+ },
+ {
+  "saida": "posts/2026-12-16/09.png",
+  "modelo": "foto",
+  "titulo": "Inter anuncia Jair Ventura como técnico para a Série B de 2027, com contrato até o fim do ano",
+  "fotos": [
+   "posts/2026-12-16/fotos/inter.jpg"
+  ],
+  "legenda": "O Internacional anunciou o técnico Jair Ventura, de 47 anos, para a campanha na Série B de 2027. O contrato vai até o fim da próxima temporada.\n\n🔹 O objetivo é levar o clube de volta à elite do futebol brasileiro.\n📊 Em 2023, Jair devolveu o Atlético Goianiense à Série A. Neste ano, conquistou a Copa do Nordeste com o Vitória, de onde saiu em novembro.\n\nA negociação foi iniciada pelo presidente recém-eleito Roberto Melo e concluída pelo vice Alexandre Chaves Barcellos.\n\nFonte: Agência Brasil\n📷 Foto: Israel Heldt/Wikimedia Commons (CC BY 2.0)\n\n#JogueiNews #Inter #SérieB #Futebol",
+  "alt": "Estádio Beira-Rio, casa do Internacional, em Porto Alegre, visto de cima durante jogo.",
+  "horario": "17:00",
+  "fonte": "Agência Brasil",
+  "foco": [
+   [
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ {
+  "saida": "posts/2026-12-16/10.png",
+  "modelo": "foto",
+  "titulo": "Estudo do Insper aponta que favelas do Rio ficaram mais pobres durante o auge das UPPs",
+  "fotos": [
+   "posts/2026-12-16/fotos/upp.jpg"
+  ],
+  "legenda": "Uma pesquisa do Insper concluiu que as favelas do Rio de Janeiro empobreceram durante o auge das UPPs, segundo o historiador Ricardo Balestreri, coordenador do Núcleo de Urbanismo Social e Segurança Pública da instituição.\n\n🔹 O período analisado inclui as primeiras experiências das UPPs, entre 2008 e 2014.\n📊 Para Balestreri, a causa foi o impacto da operação sobre atividades econômicas formais, já que o enfraquecimento financeiro do crime também atingiu comércios e trabalhos autônomos.\n\nOs números do estudo ainda não foram divulgados.\n\nFonte: Agência Brasil\n📷 Foto: Tânia Rêgo/Agência Brasil\n\n#JogueiNews #UPP #Rio #Segurança",
+  "alt": "Policiais militares em primeiro plano, com uma favela do Rio de Janeiro ao fundo.",
+  "horario": "18:00",
+  "fonte": "Agência Brasil"
+ }
+]
