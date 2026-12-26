@@ -1,0 +1,162 @@
+[
+  {
+    "modelo": "foto",
+    "fotos": [
+      "posts/2026-12-26/fotos/bombeiros.jpg"
+    ],
+    "foco": [
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "titulo": "Incêndio em casa de repouso em Porto Belo (SC) deixa ao menos 13 mortos; luto oficial de três dias",
+    "legenda": "🔹 Um incêndio atingiu a Casa de Repouso Lírio do Campo, no bairro Perequê, em Porto Belo (SC), na noite de Natal. O chamado foi registrado por volta das 19h20 de sexta-feira (25).\n\n📊 Segundo o Corpo de Bombeiros, ao menos 13 pessoas morreram. Sobreviventes foram levados a hospitais da região e o balanço pode mudar.\n\n📍 A causa ainda não foi confirmada: a Polícia Científica e a Polícia Civil vão investigar. O governador Jorginho Mello decretou luto oficial de três dias no estado.\n\nFonte: Portal Leo Dias e NSC Total\n📷 Foto: Antônio Carlos Mafalda/SECOM-SC, via Wikimedia Commons (CC BY 2.0) – imagem de arquivo do Corpo de Bombeiros de SC\n\n#JogueiNews #PortoBelo #SantaCatarina #CorpoDeBombeiros",
+    "alt": "Detalhe do uniforme azul de um bombeiro militar, com viaturas vermelhas ao fundo (imagem de arquivo).",
+    "fonte": "Portal Leo Dias / NSC Total",
+    "saida": "posts/2026-12-26/01.png",
+    "horario": "08:00"
+  },
+  {
+    "modelo": "duplo",
+    "fotos": [
+      "posts/2026-12-26/fotos/spcalor.jpg",
+      "posts/2026-12-26/fotos/calor_rj.jpg"
+    ],
+    "titulo": "Cidade de São Paulo registra 36,9°C, a maior temperatura do ano, na véspera de Natal",
+    "legenda": "🔹 A capital paulista bateu a maior temperatura de 2026 na quinta-feira (24): 36,9°C, medidos na estação de Interlagos, segundo a Defesa Civil estadual.\n\n🌡️ No Mirante de Santana, o termômetro marcou 36°C, também a maior marca do ano no local.\n\n⏰ A previsão era de chuvas em várias regiões do estado no fim do dia, por causa do aquecimento da tarde somado à alta umidade do ar.\n\nFonte: Agência Brasil\n📷 Foto: Paulo Pinto e Fernando Frazão/Agência Brasil (imagens de arquivo)\n\n#JogueiNews #Calor #SãoPaulo #DefesaCivil",
+    "alt": "Pessoas caminham na rua durante onda de calor em São Paulo, ao lado de moradores se refrescando no Rio de Janeiro (imagens de arquivo).",
+    "fonte": "Agência Brasil",
+    "saida": "posts/2026-12-26/02.png",
+    "horario": "09:00"
+  },
+  {
+    "modelo": "foto",
+    "fotos": [
+      "posts/2026-12-26/fotos/brb.jpg"
+    ],
+    "foco": [
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "titulo": "GDF cria estatal para administrar a reestruturação do BRB e separar cerca de R$ 24 bilhões em obrigações",
+    "legenda": "🔹 A governadora do Distrito Federal, Celina Leão, sancionou na quarta-feira (24) a lei que cria uma estatal para administrar a reestruturação do Banco de Brasília (BRB).\n\n📊 A empresa, de caráter temporário e não financeiro, vai gerir e liquidar obrigações ligadas a depósitos judiciais e administrativos e a precatórios. Cerca de R$ 24 bilhões em obrigações serão transferidos do banco para ela.\n\n📍 A crise do BRB decorre de operações com o Banco Master, alvo de investigação da Polícia Federal. O governo federal descartou assumir o custo do problema.\n\nFonte: Agência Brasil\n📷 Foto: Rafa Neddermeyer/Agência Brasil\n\n#JogueiNews #BRB #DistritoFederal #BancoMaster",
+    "alt": "Fachada do prédio do Banco de Brasília, com o logotipo do BRB, vista de cima em dia de céu azul.",
+    "fonte": "Agência Brasil",
+    "saida": "posts/2026-12-26/03.png",
+    "horario": "10:00"
+  },
+  {
+    "modelo": "duplo",
+    "fotos": [
+      "posts/2026-12-26/fotos/mei.jpg",
+      "posts/2026-12-26/fotos/covid.jpg"
+    ],
+    "titulo": "Perdão de dívidas do MEI: débitos com o INSS vencidos até 13/10/2026 serão zerados a partir de 1º de janeiro",
+    "legenda": "🔹 Cerca de 4 milhões de microempreendedores individuais devem ter dívidas federais com o INSS canceladas a partir de 1º de janeiro de 2027, segundo a PGFN. Juros e multas também são perdoados.\n\n📊 Valem os débitos vencidos até 13 de outubro de 2026. O perdão é automático e gratuito, sem necessidade de pedido. A PGFN recomenda consultar o portal Regularize a partir de 10 de janeiro.\n\n⏰ Quem continuar ativo precisa pagar o DAS-MEI em dia de janeiro a junho de 2027 para não perder o benefício. Dívidas em disputa na Justiça não são perdoadas automaticamente. A PGFN alerta que não há cobrança de taxas e que não é preciso contratar intermediários.\n\nFonte: Agência Brasil\n📷 Foto: Rafa Neddermeyer e Rovena Rosa/Agência Brasil (imagens de arquivo)\n\n#JogueiNews #MEI #PGFN #Economia",
+    "alt": "Cabeleireira atende uma cliente em um espaço de beleza, ao lado de uma rua comercial movimentada de São Paulo (imagens de arquivo).",
+    "fonte": "Agência Brasil",
+    "saida": "posts/2026-12-26/04.png",
+    "horario": "11:00"
+  },
+  {
+    "modelo": "duplo",
+    "fotos": [
+      "posts/2026-12-26/fotos/vacina.jpg",
+      "posts/2026-12-26/fotos/clinica.jpg"
+    ],
+    "titulo": "Variante PJ.2.1 do coronavírus já está em 17 estados e no DF e responde por 66% das amostras, diz Fiocruz",
+    "legenda": "🔹 A linhagem PJ.2.1 do Sars-CoV-2, identificada no Canadá em maio e detectada no Brasil no fim de agosto, já circula em 17 unidades da federação, segundo a Fiocruz.\n\n📊 Entre 15/11 e 12/12, ela esteve em 273 das 411 amostras analisadas (66%) e superou a família XFG, que predominava desde 2025.\n\n📍 Segundo a virologista Paola Cristina Resende, da Fiocruz, não há evidências de maior gravidade, e testes e vacinas atuais seguem eficazes. Há indícios de maior transmissibilidade, mas são necessários estudos mais robustos.\n\nFonte: Agência Brasil\n📷 Foto: Tânia Rêgo e Tomaz Silva/Agência Brasil (imagens de arquivo)\n\n#JogueiNews #Covid19 #Fiocruz #Saúde",
+    "alt": "Profissional de saúde aplica vacina em uma pessoa, ao lado de um atendimento em consultório médico (imagens de arquivo).",
+    "fonte": "Agência Brasil",
+    "saida": "posts/2026-12-26/05.png",
+    "horario": "12:00"
+  },
+  {
+    "modelo": "foto",
+    "fotos": [
+      "posts/2026-12-26/fotos/covid.jpg"
+    ],
+    "foco": [
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "titulo": "SRAG segue em alta no país: 6 estados e 8 capitais estão em nível de alerta, aponta InfoGripe",
+    "legenda": "🔹 O boletim do InfoGripe, da Fiocruz, divulgado na quinta-feira (24), mostra que os casos de síndrome respiratória aguda grave (SRAG) continuam crescendo no país. A análise se refere à semana de 13 a 19 de dezembro.\n\n📊 Seis estados estão em alerta, risco ou alto risco com tendência de alta: Pará, Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Santa Catarina. Entre as capitais, são oito, incluindo Belém, Belo Horizonte, Campo Grande, Florianópolis e Rio de Janeiro.\n\n📍 A covid-19 é o principal motor da alta, sobretudo em MS, MG e RJ. No Rio e no Pará, a influenza A também contribui. A incidência por covid é maior entre crianças menores de 2 anos, e a mortalidade, entre idosos.\n\nFonte: Agência Brasil\n📷 Foto: Rovena Rosa/Agência Brasil (imagem de arquivo)\n\n#JogueiNews #SRAG #InfoGripe #Fiocruz",
+    "alt": "Pessoas caminham por uma rua comercial movimentada no centro de São Paulo (imagem de arquivo).",
+    "fonte": "Agência Brasil",
+    "saida": "posts/2026-12-26/06.png",
+    "horario": "13:00"
+  },
+  {
+    "modelo": "duplo",
+    "fotos": [
+      "posts/2026-12-26/fotos/ctps.jpg",
+      "posts/2026-12-26/fotos/mei.jpg"
+    ],
+    "titulo": "Decreto fixa o salário mínimo em R$ 1.743 a partir de janeiro; reajuste é de 7,5%",
+    "legenda": "🔹 O decreto que fixa o salário mínimo de 2027 em R$ 1.743 foi publicado em edição extra do Diário Oficial da União na quarta-feira (23).\n\n📊 O valor é R$ 122 maior que os atuais R$ 1.621, um aumento de 7,5%. Pelo decreto, o valor diário passa a R$ 58,10.\n\n⏰ O valor da hora é de R$ 8,30 para jornada semanal de 42 horas e de R$ 8,72 para 40 horas semanais, limite máximo da jornada ordinária a partir de 16 de dezembro.\n\nFonte: Agência Brasil\n📷 Foto: Marcello Casal Jr e Rafa Neddermeyer/Agência Brasil (imagens de arquivo)\n\n#JogueiNews #SalárioMínimo #2027 #Economia",
+    "alt": "Carteira de trabalho sobre uma mesa, ao lado de uma cabeleireira atendendo uma cliente (imagens de arquivo).",
+    "fonte": "Agência Brasil",
+    "saida": "posts/2026-12-26/07.png",
+    "horario": "14:00"
+  },
+  {
+    "modelo": "foto",
+    "fotos": [
+      "posts/2026-12-26/fotos/bolsa.jpg"
+    ],
+    "foco": [
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "titulo": "Bolsa Família: pagamentos de 2027 serão concentrados em quatro dias úteis por mês; veja as datas",
+    "legenda": "🔹 Uma portaria publicada em 23/12 reduz o calendário do Bolsa Família: em 2027, os pagamentos serão feitos em quatro dias úteis por mês, e não mais em dez, como em 2026. As datas seguem o último dígito do NIS.\n\n📊 Janeiro: finais 1, 2 e 3 recebem em 18, 19 e 20/01; finais 4 a 0, em 21/01. Fevereiro: finais 1, 2 e 3 em 15, 16 e 17/02; finais 4 a 0, em 18/02.\n\n📍 De março a dezembro, os pagamentos ocorrem em quatro dias consecutivos: março (16 a 19), abril (13 a 16) e maio (18 a 21). Segundo o MDS, o objetivo é liberar os recursos mais rápido às famílias.\n\nFonte: Agência Brasil\n📷 Foto: Lyon Santos/MDS (imagem de arquivo)\n\n#JogueiNews #BolsaFamília #MDS #Calendário2027",
+    "alt": "Mão segura o cartão do Programa Bolsa Família (imagem de arquivo).",
+    "fonte": "Agência Brasil",
+    "saida": "posts/2026-12-26/08.png",
+    "horario": "15:00"
+  },
+  {
+    "modelo": "foto",
+    "fotos": [
+      "posts/2026-12-26/fotos/esim.jpg"
+    ],
+    "foco": [
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "titulo": "Banco do Brasil passa a vender eSIM da Correios Celular pelo aplicativo; planos vão de R$ 30 a R$ 75",
+    "legenda": "🔹 O Banco do Brasil começou a vender o eSIM da Correios Celular pelo Shopping BB, marketplace do aplicativo do banco. Com ele, o cliente contrata uma linha pré-paga sem chip físico.\n\n📊 Os planos custam de R$ 30 a R$ 75, com franquias de 10 GB a 35 GB de internet. O eSIM tem custo inicial de R$ 5.\n\n📍 Depois de conferir se o celular é compatível, pagar por débito, cartão de crédito ou pontos Livelo, o cliente recebe um QR Code para instalar o eSIM e liga para ativar a linha.\n\nFonte: Agência Brasil\n📷 Foto: Fabio Rodrigues-Pozzebom/Agência Brasil (imagem de arquivo)\n\n#JogueiNews #BancoDoBrasil #eSIM #Celular",
+    "alt": "Pessoa idosa usando um celular na rodoviária do Plano Piloto, em Brasília (imagem de arquivo).",
+    "fonte": "Agência Brasil",
+    "saida": "posts/2026-12-26/09.png",
+    "horario": "16:00"
+  },
+  {
+    "modelo": "foto",
+    "fotos": [
+      "posts/2026-12-26/fotos/mararegia.jpg"
+    ],
+    "foco": [
+      [
+        0.5,
+        0.4
+      ]
+    ],
+    "titulo": "Radialista Mara Régia, da Rádio Nacional, entra para a galeria do Museu da Imagem e do Som do Rio",
+    "legenda": "🔹 A jornalista e radialista da EBC Mara Régia foi escolhida para integrar a galeria do projeto \"Depoimentos para a Posteridade\", do Museu da Imagem e do Som do Rio de Janeiro (MIS-RJ).\n\n📊 A homenagem coincide com os 45 anos do programa Viva Maria, que ela apresenta na Rádio Nacional.\n\n📍 Criado em 1966, o projeto reúne relatos de personalidades da cultura brasileira e tem mais de mil depoimentos, como os de Pixinguinha e Chico Buarque.\n\nFonte: Agência Brasil\n📷 Foto: Fabio Rodrigues-Pozzebom/Agência Brasil (imagem de arquivo)\n\n#JogueiNews #MaraRégia #RádioNacional #MISRJ",
+    "alt": "A radialista Mara Régia durante comemoração dos 48 anos da Rádio Nacional da Amazônia (imagem de arquivo).",
+    "fonte": "Agência Brasil",
+    "saida": "posts/2026-12-26/10.png",
+    "horario": "17:00"
+  }
+]
