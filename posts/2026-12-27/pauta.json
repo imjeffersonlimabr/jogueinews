@@ -1,0 +1,43 @@
+[
+ {
+  "saida": "posts/2026-12-27/01.png",
+  "modelo": "duplo",
+  "titulo": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres",
+  "fotos": [
+   "posts/2026-12-27/fotos/fatima.jpg",
+   "posts/2026-12-27/fotos/kassab_d.jpg"
+  ],
+  "foco": [
+   [
+    0.5,
+    0.3
+   ],
+   [
+    0.5,
+    0.3
+   ]
+  ],
+  "horario": "2026-12-27T08:00:00",
+  "fonte": "Agência Brasil",
+  "alt": "Montagem com a governadora Fátima Bezerra, de blusa vermelha e microfone na mão, e Gilberto Kassab, de terno escuro, falando em um púlpito.",
+  "legenda": "🔹 O presidente Lula anunciou, em transmissão ao vivo nas redes sociais no sábado (26), mais dois nomes para o ministério do quarto mandato.\n\n📍 Gilberto Kassab, presidente nacional do PSD e ex-prefeito de São Paulo, vai comandar o Ministério das Cidades. Fátima Bezerra (PT), governadora do Rio Grande do Norte, ficará com o Ministério das Mulheres.\n\n📊 Com os dois, já são 20 nomes confirmados. Lula disse que novos anúncios virão em outra transmissão, no dia 30.\n\nFonte: Agência Brasil\n📷 Foto: Fabio Rodrigues-Pozzebom e Wilson Dias/Agência Brasil\n\n#JogueiNews #Lula #Ministérios #Política"
+ },
+ {
+  "saida": "posts/2026-12-27/02.png",
+  "modelo": "foto",
+  "titulo": "Trocou presente de Natal? Veja o que diz o Código do Consumidor sobre trocas e devoluções",
+  "fotos": [
+   "posts/2026-12-27/fotos/natal.jpg"
+  ],
+  "foco": [
+   [
+    0.5,
+    0.5
+   ]
+  ],
+  "horario": "2026-12-27T09:00:00",
+  "fonte": "Agência Brasil",
+  "alt": "Pessoa de costas observa manequins com roupas na vitrine de uma loja.",
+  "legenda": "🔹 Muita gente volta às lojas para trocar presentes de Natal. As regras dependem do motivo da troca e de onde a compra foi feita.\n\n📍 Produto com defeito: são 30 dias para reclamar de itens não duráveis e 90 dias para os duráveis. Se o problema não for resolvido em 30 dias, o consumidor pode escolher entre troca, reembolso ou abatimento do preço.\n\n🛒 Loja física: o Código de Defesa do Consumidor não obriga a troca por gosto, tamanho ou cor; cada loja define sua política.\n\n💻 Compra online ou por telefone: dá para devolver em até 7 dias após o recebimento, sem precisar explicar o motivo.\n\n⏰ Guarde a nota fiscal e mantenha a etiqueta no produto.\n\nFonte: Agência Brasil\n📷 Foto: Fernando Frazão/Agência Brasil\n\n#JogueiNews #Consumidor #Natal #Direitos"
+ }
+]
