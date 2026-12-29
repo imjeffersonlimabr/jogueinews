@@ -1,0 +1,149 @@
+[
+ {
+  "saida": "posts/2026-12-29/01.png",
+  "modelo": "duplo",
+  "titulo": "EUA elevam alerta de viagem a Cuba para o nível 3 e pedem que americanos 'reconsiderem' visitas à ilha",
+  "fotos": [
+   "posts/2026-12-29/fotos/Flag_of_the_United_States.png",
+   "posts/2026-12-29/fotos/Flag_of_Cuba.png"
+  ],
+  "legenda": "🔹 O Departamento de Estado dos EUA elevou, nesta segunda-feira (28), o alerta de viagem para Cuba ao nível 3 e recomendou que os americanos reconsiderem seus planos de visita à ilha.\n\n📍 O órgão cita instabilidade, criminalidade e fornecimento instável de energia elétrica. O nível 3 é o segundo mais alto de uma escala de quatro, e o aviso também lembra a proibição de viagens turísticas dos EUA a Cuba.\n\n⏰ A decisão veio após o ataque americano a instalações em Havana, anunciado por Donald Trump. Ele prometeu ações mais amplas e \"severas\" caso haja retaliação.\n\nFonte: g1\n📷 Foto: bandeiras dos EUA e de Cuba (domínio público), via Wikimedia Commons\n\n#JogueiNews #Cuba #EUA #Havana",
+  "alt": "Bandeiras dos Estados Unidos e de Cuba lado a lado.",
+  "horario": "08:00",
+  "fonte": "g1"
+ },
+ {
+  "saida": "posts/2026-12-29/02.png",
+  "modelo": "foto",
+  "titulo": "Guerra de liminares no STF: Fachin propõe regra para impedir que ministros derrubem decisões de colegas",
+  "fotos": [
+   "posts/2026-12-29/fotos/fachin.jpg"
+  ],
+  "legenda": "🔹 O presidente do STF, Edson Fachin, enviou aos demais ministros, nesta segunda-feira (28), uma proposta de mudança no regimento interno da Corte para evitar que um ministro derrube ou suspenda decisão individual de um colega.\n\n📍 O texto também trata dos pedidos de vista, que interrompem um julgamento para análise mais longa de um caso. A ideia segue a linha de sugestão feita antes pelo ministro Gilmar Mendes.\n\n⏰ A proposta será analisada por uma comissão formada por Luiz Fux, Alexandre de Moraes e Nunes Marques. Depois, precisará ser aprovada em sessão administrativa.\n\nFonte: g1\n📷 Foto: Agência Brasil (imagem de arquivo)\n\n#JogueiNews #STF #Fachin #Judiciário",
+  "alt": "Edson Fachin, presidente do Supremo Tribunal Federal, em imagem de arquivo.",
+  "horario": "09:00",
+  "fonte": "g1",
+  "foco": [
+   [
+    0.55,
+    0.3
+   ]
+  ]
+ },
+ {
+  "saida": "posts/2026-12-29/03.png",
+  "modelo": "duplo",
+  "titulo": "Onda de calor ganha força: SP pode chegar a 37°C na quarta e alerta de grande perigo cobre 2.387 municípios",
+  "fotos": [
+   "posts/2026-12-29/fotos/calor_rj.jpg",
+   "posts/2026-12-29/fotos/calor_rio.jpg"
+  ],
+  "legenda": "🔹 As temperaturas voltam a subir em todo o estado de São Paulo nesta terça (29), após o alívio provocado por uma frente fria no fim de semana. Segundo a Climatempo, a capital paulista pode chegar a 37°C na quarta (30).\n\n📊 O Inmet mantém alerta vermelho, de grande perigo: são 1.940 municípios de 10 estados e do DF nesta terça, e 2.387 municípios de 15 estados e do DF na quarta.\n\n⏰ A onda de calor, que atinge boa parte do país desde 23 de dezembro, deve durar até pelo menos 1º de janeiro. No Sul, há risco de temporais com granizo e rajadas de até 70 km/h.\n\nFonte: g1\n📷 Foto: Paulo Pinto e Fernando Frazão/Agência Brasil (imagens de arquivo)\n\n#JogueiNews #OndaDeCalor #Inmet #Calor",
+  "alt": "Mulher bebe água em um copo em dia de calor e pedestre com sombrinha em calçada ensolarada (imagens de arquivo).",
+  "horario": "10:00",
+  "fonte": "g1"
+ },
+ {
+  "saida": "posts/2026-12-29/04.png",
+  "modelo": "foto",
+  "titulo": "Gilmar Mendes manda Tribunal de Contas do DF explicar gratificações pagas após decisões do STF sobre penduricalhos",
+  "fotos": [
+   "posts/2026-12-29/fotos/stf.jpg"
+  ],
+  "legenda": "🔹 O ministro do STF Gilmar Mendes cobrou explicações do Tribunal de Contas do Distrito Federal (TCDF) sobre suposto descumprimento dos limites fixados pelo Supremo para os chamados \"penduricalhos\".\n\n📍 A decisão, assinada na segunda (28), dá 15 dias para o TCDF e o Ministério Público de Contas indicarem o fundamento legal de cada gratificação citada em denúncia do Instituto Ops, levada ao STF em novembro.\n\n⏰ A denúncia afirma que, depois da decisão de maio que reforçou as regras, gratificações teriam sido substituídas ou pagas de forma cumulativa. O g1 pediu posicionamento ao TCDF e aguardava retorno.\n\nFonte: g1\n📷 Foto: Marcello Casal Jr/Agência Brasil (imagem de arquivo)\n\n#JogueiNews #STF #TCDF #Penduricalhos",
+  "alt": "Estátua da Justiça em frente ao prédio do Supremo Tribunal Federal (imagem de arquivo).",
+  "horario": "11:00",
+  "fonte": "g1"
+ },
+ {
+  "saida": "posts/2026-12-29/05.png",
+  "modelo": "duplo",
+  "titulo": "Orçamento de 2027 prevê mais de 50 mil provimentos no serviço público federal; entenda o que isso significa",
+  "fotos": [
+   "posts/2026-12-29/fotos/esplanada.jpg",
+   "posts/2026-12-29/fotos/ctps.jpg"
+  ],
+  "legenda": "🔹 O Orçamento de 2027, aprovado pelo Congresso em 17 de dezembro, prevê 50.912 provimentos no serviço público federal e 5.236 novos cargos, funções e gratificações, segundo levantamento do Estratégia Concursos.\n\n📊 A maior parte está no Poder Executivo, com 46.760 provimentos. Na educação, são 19.438, incluindo universidades e institutos federais.\n\n📍 Atenção: provimento é o preenchimento de um cargo e inclui nomeação de aprovados em seleções ainda válidas, funções e gratificações. Ou seja, 50 mil não são 50 mil vagas à espera de edital.\n\nFonte: R7\n📷 Foto: Rafa Neddermeyer e Marcello Casal Jr/Agência Brasil (imagens de arquivo)\n\n#JogueiNews #Concursos #Orçamento2027 #ServiçoPúblico",
+  "alt": "Catedral de Brasília e uma carteira de trabalho sendo preenchida (imagens de arquivo).",
+  "horario": "12:00",
+  "fonte": "R7"
+ },
+ {
+  "saida": "posts/2026-12-29/06.png",
+  "modelo": "foto",
+  "titulo": "Licença-paternidade de 10 dias começa a valer na sexta (1º); prazo chegará a 20 dias em 2029",
+  "fotos": [
+   "posts/2026-12-29/fotos/ctps.jpg"
+  ],
+  "legenda": "🔹 A lei que amplia a licença-paternidade, sancionada em março, passa a valer nesta sexta-feira (1º). Pais de recém-nascidos, de crianças adotadas ou sob guarda para adoção terão 10 dias de licença, em vez dos cinco atuais, sem redução salarial.\n\n📍 O período aumenta de forma gradual e chegará a 20 dias em 2029. A lei cria o salário-paternidade, pago pelo INSS como reembolso às empresas, e estende o direito a trabalhadores fora da CLT.\n\n⏰ O trabalhador terá estabilidade no emprego desde o início da licença até 30 dias após o retorno. O benefício pode ser suspenso em casos de violência doméstica.\n\nFonte: g1\n📷 Foto: Marcello Casal Jr/Agência Brasil (imagem de arquivo)\n\n#JogueiNews #LicençaPaternidade #Trabalho #INSS",
+  "alt": "Mão preenchendo uma carteira de trabalho (imagem de arquivo).",
+  "horario": "13:00",
+  "fonte": "g1",
+  "foco": [
+   [
+    0.6,
+    0.5
+   ]
+  ]
+ },
+ {
+  "saida": "posts/2026-12-29/07.png",
+  "modelo": "duplo",
+  "titulo": "Mega da Virada tem prêmio estimado em mais de R$ 1 bilhão; veja como participar de um bolão",
+  "fotos": [
+   "posts/2026-12-29/fotos/megasena.jpg",
+   "posts/2026-12-29/fotos/dinheiro.jpg"
+  ],
+  "legenda": "🔹 A Mega da Virada de 2026 tem prêmio estimado em mais de R$ 1 bilhão. O sorteio será em 1º de janeiro de 2027.\n\n📍 Apostas simples podem ser feitas até 31 de dezembro. Os Bolões Caixa podem ser comprados de forma digital até as 9h do dia 1º de janeiro.\n\n📊 Cada bolão pode ter até dez apostas, e as cotas variam de 2 a 100. O bolão da Mega-Sena tem preço mínimo de R$ 18, e cada cota deve custar pelo menos R$ 7.\n\n⏰ Também é possível entrar em bolões organizados por lotéricas, mas, nesse caso, os números são escolhidos pelo sistema.\n\nFonte: g1\n📷 Foto: Rafa Neddermeyer e Marcello Casal Jr/Agência Brasil (imagens de arquivo)\n\n#JogueiNews #MegaDaVirada #Loterias #Bolão",
+  "alt": "Volantes da Mega-Sena sendo preenchidos e notas de dinheiro (imagens de arquivo).",
+  "horario": "14:00",
+  "fonte": "g1"
+ },
+ {
+  "saida": "posts/2026-12-29/08.png",
+  "modelo": "foto",
+  "titulo": "Picanha fica 17,11% mais cara em 2026, a maior alta em quatro anos; preço deve seguir elevado em 2027",
+  "fotos": [
+   "posts/2026-12-29/fotos/gado.jpg"
+  ],
+  "legenda": "🔹 A picanha subiu 17,11% em 2026, a maior variação dos últimos quatro anos, segundo o IPCA acumulado em 12 meses até novembro. O grupo das carnes em geral avançou 14,86%, contra inflação de 4,82% no período.\n\n📊 Em dezembro, o quilo chegou a R$ 74,70 no atacado em São Paulo, de acordo com a Safras & Mercado.\n\n📍 A Conab aponta que a entressafra limitou a oferta de animais para abate. A consultoria prevê que a picanha continue cara em 2027, por causa do ciclo pecuário e da oferta mais apertada de gado.\n\nFonte: R7\n📷 Foto: Simon Dawson e Carlos Ebert/Wikimedia Commons (CC BY 2.0)\n\n#JogueiNews #Picanha #Inflação #Economia",
+  "alt": "Gado pastando em uma área de campo aberto, com serra ao fundo (imagem de arquivo).",
+  "horario": "15:00",
+  "fonte": "R7"
+ },
+ {
+  "saida": "posts/2026-12-29/09.png",
+  "modelo": "duplo",
+  "titulo": "Corinthians inicia reformulação e já promoveu 18 mudanças no departamento de futebol em dezembro",
+  "fotos": [
+   "posts/2026-12-29/fotos/torcida.jpg",
+   "posts/2026-12-29/fotos/torcida.jpg"
+  ],
+  "legenda": "🔹 O Corinthians já fez 18 mudanças no departamento de futebol profissional ao longo de dezembro, entre chegadas e saídas, em meio ao planejamento para 2027.\n\n📍 A reformulação envolve comissão técnica, gestão e estrutura administrativa. As movimentações começaram após o fim do Brasileirão e ganharam força com a transição para a gestão de Sérgio Janikian e o afastamento de Osmar Stabile.\n\n📊 André Jorge, que trabalhou no clube em 2024 e 2025, voltou como executivo de Saúde e Performance. Sete profissionais deixaram o Corinthians e não seguirão em 2027.\n\nFonte: ge\n📷 Foto: Soccer Digital (domínio público), via Wikimedia Commons; imagem de arquivo\n\n#JogueiNews #Corinthians #Futebol #Brasileirão",
+  "alt": "Torcida do Corinthians em arquibancada, com placar eletrônico da Neo Química Arena ao fundo (imagem de arquivo).",
+  "horario": "16:00",
+  "fonte": "ge",
+  "foco": [
+   [
+    0.25,
+    0.5
+   ],
+   [
+    0.8,
+    0.5
+   ]
+  ]
+ },
+ {
+  "saida": "posts/2026-12-29/10.png",
+  "modelo": "foto",
+  "titulo": "Cristiano Ronaldo, a oito gols dos mil na carreira, diz que marca valerá mais que sua primeira Bola de Ouro",
+  "fotos": [
+   "posts/2026-12-29/fotos/estadio.jpg"
+  ],
+  "legenda": "🔹 Cristiano Ronaldo chegou a 992 gols na carreira e está a oito da marca de mil. Em participação no Globe Soccer Awards, o craque português admitiu ansiedade com o número.\n\n📍 Ele disse que, para chegar lá, precisa ter paciência, continuar fazendo o que vem fazendo e, esperava, não sofrer lesões. Segundo ele, atingir os mil gols será uma das conquistas mais importantes da vida.\n\n⏰ Cristiano afirmou ainda que o feito será ainda melhor do que ganhar a primeira Champions League ou a primeira Bola de Ouro.\n\nFonte: ge\n📷 Foto: Wikimedia Commons (CC BY-SA 4.0): Boaventuravinicius, Drmarcelodavid e Rafael Henrique Serra (imagens ilustrativas de estádios)\n\n#JogueiNews #CristianoRonaldo #Futebol #1000Gols",
+  "alt": "Estádio de futebol visto das arquibancadas (imagem de arquivo).",
+  "horario": "17:00",
+  "fonte": "ge"
+ }
+]
